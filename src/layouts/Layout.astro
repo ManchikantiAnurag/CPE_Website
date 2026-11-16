@@ -55,6 +55,7 @@ const schema = {
                 streetAddress: Object.values(contact.address).filter(Boolean).join(", "),
                 addressCountry: "IN",
             },
+            sameAs: contact.social_links.map((link) => link.url),
         },
         {
             "@type": "WebSite",
