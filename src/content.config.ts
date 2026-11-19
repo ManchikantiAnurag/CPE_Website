@@ -67,7 +67,11 @@ const courses = defineCollection({
         code: z.string(),
         display_code: z.string().trim().optional(),
         title: z.string(),
+        /** Page H1; the title stays the programme name on cards and menus. */
+        heading: z.string().trim().optional(),
         tagline: z.string(),
+        /** Search title and description; fall back to the title and tagline. */
+        seo: seo.optional(),
         order: z.number(),
         overview: z.string(),
         highlights: z.array(z.string()).default([]),

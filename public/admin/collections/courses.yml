@@ -37,10 +37,31 @@ collections:
         widget: string
         hint: Full programme name, e.g. Mathematics, Economics & Commerce.
 
+      - label: Page Heading
+        name: heading
+        widget: string
+        required: false
+        hint: The main heading (H1) on the course page. Leave empty to use the course title. Cards and menus always show the course title.
+
       - label: Tagline
         name: tagline
         widget: text
         hint: One or two sentences summarising the programme.
+
+      - label: Search & Social
+        name: seo
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+          - label: Meta Title
+            name: meta_title
+            widget: string
+            hint: Shown as the browser tab and search result title. Leave empty to use the course title.
+          - label: Meta Description
+            name: meta_description
+            widget: text
+            hint: Shown under the title in search results. Leave empty to use the tagline.
 
       - label: Display Order
         name: order
