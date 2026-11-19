@@ -61,7 +61,10 @@ const render = async (name, title) => {
 await mkdir(output, { recursive: true });
 for (const [slug, directory] of pageSources) {
     const { meta_title } = JSON.parse(await readFile(join(content, directory, "seo.json"), "utf8"));
-    const title = slug === "home" ? "CPE Junior College" : meta_title.replace(/ — CPE Junior College$/, "");
+    // Meta titles carry a "| keyword" or "| brand" tail; the card shows the lead phrase.
+    const title = slug === "home"
+        ? "CPE Junior College"
+        : meta_title.split(" | ")[0].replace(/ — CPE Junior College$/, "");
     await render(slug, title);
 }
 for (const filename of await readdir(join(content, "courses"))) {
