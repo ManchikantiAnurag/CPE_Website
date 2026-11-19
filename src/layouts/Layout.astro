@@ -126,7 +126,7 @@ const schema = {
                 <slot name="hero" />
             </div>
         </div>
-        <main class="flex-1 overflow-x-clip">
+        <main class:list={["flex-1 overflow-x-clip", { "inner-page-content": Astro.url.pathname !== "/" }]}>
             <slot />
         </main>
         <Footer />
@@ -135,6 +135,17 @@ const schema = {
 </html>
 
 <style>
+    /* Keep the first visible content block close to the hero on inner pages. */
+    .inner-page-content > :global(:nth-child(1 of :not([hidden]))) {
+        padding-top: 32px;
+    }
+
+    @media (min-width: 768px) {
+        .inner-page-content > :global(:nth-child(1 of :not([hidden]))) {
+            padding-top: 40px;
+        }
+    }
+
     html,
     body {
         margin: 0;
