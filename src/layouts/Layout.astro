@@ -27,9 +27,11 @@ const {
     structuredData,
     noindex = false,
 } = Astro.props;
-const pageTitle = title?.includes(site.college_name)
-    ? title
-    : title ? `${title} | ${site.college_name}` : site.college_name;
+// A title that already names CPE is a complete SEO title and is used as
+// written; any other title gets the college name appended.
+const pageTitle = !title
+    ? site.college_name
+    : /\bCPE\b/.test(title) ? title : `${title} | ${site.college_name}`;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 // Unindexed pages have no generated OG image of their own.
 const ogName = Astro.url.pathname === "/" || noindex

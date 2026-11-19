@@ -19,7 +19,8 @@ for (const url of urls) {
     assert.ok(html.includes(`rel="canonical" href="${url.href}"`), url.pathname);
     assert.equal([...html.matchAll(/<h1[\s>]/g)].length, 1, `${url.pathname}: one H1`);
     const title = html.match(/<title>(.*?)<\/title>/s)?.[1];
-    assert.equal(title?.split("CPE Junior College").length, 2, `${url.pathname}: brand once`);
+    assert.match(title ?? "", /\bCPE\b/, `${url.pathname}: brand in title`);
+    assert.ok(title.split("CPE Junior College").length <= 2, `${url.pathname}: brand once`);
     const blocks = [...html.matchAll(/<script\b[^>]*type="application\/ld\+json"[^>]*>(.*?)<\/script>/gs)];
     assert.equal(blocks.length, 1, `${url.pathname}: JSON-LD present`);
     const graph = JSON.parse(blocks[0][1])["@graph"];
