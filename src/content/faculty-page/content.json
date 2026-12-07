@@ -23,7 +23,7 @@
     {
       "name": "U. Santoshi",
       "department": "Sanskrit Faculty",
-      "photo": "/media/faculty/u-santoshi.webp"
+      "photo": "/media/sanskrit_madam_landscape_400x311.png"
     },
     {
       "name": "Y. Krishna Prasad",
@@ -33,7 +33,7 @@
     {
       "name": "M. Kalyan Kumar",
       "department": "Mathematics Faculty",
-      "photo": "/media/faculty/m-kalyan-kumar.webp"
+      "photo": "/media/portrait_landscape_400x311.png"
     },
     {
       "name": "B. Mohan Chandu",
@@ -93,7 +93,12 @@
     {
       "name": "B. Nandini",
       "department": "Law Faculty",
-      "photo": "/media/faculty/b-nandini.webp"
+      "photo": "/media/Portrait of Law madam.png"
+    },
+    {
+      "name": "G. Ramesh",
+      "department": "English",
+      "photo": "/media/Studio Portrait of Ramesh Sir.png"
     }
   ]
 }
