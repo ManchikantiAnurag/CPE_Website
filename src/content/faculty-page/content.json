@@ -6,6 +6,11 @@
   "empty_message": "Faculty details will be published here soon.",
   "members": [
     {
+      "name": "G. Ramesh",
+      "department": "English",
+      "photo": "/media/Studio Portrait of Ramesh Sir.png"
+    },
+    {
       "name": "M. Vidyavathi",
       "department": "English Faculty - VIP Campus",
       "photo": "/media/faculty/m-vidyavathi.webp"
@@ -94,11 +99,6 @@
       "name": "B. Nandini",
       "department": "Law Faculty",
       "photo": "/media/Portrait of Law madam.png"
-    },
-    {
-      "name": "G. Ramesh",
-      "department": "English",
-      "photo": "/media/Studio Portrait of Ramesh Sir.png"
     }
   ]
 }
