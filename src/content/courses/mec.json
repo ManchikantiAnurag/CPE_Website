@@ -1,5 +1,5 @@
 {
-  "code": "MEC",
+  "code": "CA Foundation",
   "display_code": "MEC CA/CMA",
   "title": "Intermediate (MEC) Integrated CA / CMA Foundation",
   "heading": "Intermediate MEC with Integrated CA and CMA Foundation Coaching",
@@ -18,26 +18,6 @@
     "Integrated CA / CMA Foundation coaching",
     "Accounting and quantitative aptitude practice",
     "Regular assessments and problem-solving workshops"
-  ],
-  "careers": [
-    "ca-and-cma",
-    "accounting-and-finance",
-    "auditing-and-taxation",
-    "corporate-finance",
-    "banking-and-financial-services",
-    "cost-management",
-    "financial-analysis",
-    "corporate-compliance",
-    "government-services",
-    "higher-education",
-    "entrepreneurship"
-  ],
-  "enquiry_phones": [
-    "9666829555",
-    "9666829554"
-  ],
-  "enquiry_emails": [
-    "cpejuniorcollege@gmail.com"
   ],
   "sections": [
     {
@@ -201,5 +181,25 @@
       "closing_paragraphs": [],
       "subsections": []
     }
+  ],
+  "careers": [
+    "ca-and-cma",
+    "accounting-and-finance",
+    "auditing-and-taxation",
+    "corporate-finance",
+    "banking-and-financial-services",
+    "cost-management",
+    "financial-analysis",
+    "corporate-compliance",
+    "government-services",
+    "higher-education",
+    "entrepreneurship"
+  ],
+  "enquiry_phones": [
+    "9666829555",
+    "9666829554"
+  ],
+  "enquiry_emails": [
+    "cpejuniorcollege@gmail.com"
   ]
 }
