@@ -1,45 +1,29 @@
 {
   "code": "IPMAT",
+  "display_code": "Intermediate MEC - IPMAT",
   "title": "Intermediate MEC with IPMAT Integration",
   "heading": "Intermediate MEC with Integrated IPMAT Preparation",
-  "tagline": "Designed for students aiming to enter IIMs directly after Class 12, without a degree or CAT.",
+  "tagline": "Prepare for admission to the IIMs directly after Class XII through IPMAT, with coaching by IIM graduates, personalised mentoring, book clubs, online assessments and guided newspaper reading.",
   "seo": {
-    "meta_title": "IPMAT Coaching in Visakhapatnam | CPE MEC Course",
-    "meta_description": "Prepare for IPMAT with CPE's integrated MEC programme in Visakhapatnam. Explore IIM entrance preparation, eligibility and course details. Enquire today."
+    "meta_title": "IPMAT Coaching in Visakhapatnam | Integrated MEC | CPE Junior College",
+    "meta_description": "Prepare for IPMAT with CPE Junior College’s integrated MEC programme in Visakhapatnam, featuring IIM graduate faculty, personalised mentoring and online assessments."
   },
   "order": 2,
-  "overview": "This programme is designed for students who want to enter the Indian Institutes of Management (IIMs) straight after Class 12, without waiting for a degree and the CAT examination.",
+  "duration": "Integrated with 2 years of Intermediate (MEC)",
+  "eligibility": "Class 10 pass with at least 60% marks.",
+  "board": "Board of Intermediate Education, Andhra Pradesh",
+  "overview": "### Programme Overview\n\nCPE Junior College’s two-year Integrated MEC with IPMAT programme combines Intermediate education with focused preparation for undergraduate management entrance examinations.\n\nThe programme is designed for students aspiring to join the Integrated Programmes in Management (IPM) offered by the IIMs directly after Class XII, without having to complete a bachelor’s degree or appear for CAT. It also prepares students for BBA and other undergraduate programmes at leading institutions such as Christ University, Symbiosis and TAPMI.\n\nIPMAT coaching begins on the very first day of Intermediate First Year, with classes conducted by IIM graduates. The programme focuses on developing quantitative aptitude, verbal ability, logical reasoning and critical thinking skills.\n\nRegular mentoring sessions, book clubs, guided newspaper reading, online assessments and mock interviews help students develop the knowledge, confidence and communication skills required for management entrance examinations and admission interviews.",
   "highlights": [
     "Quantitative ability, both MCQ and short answer",
     "Verbal ability and logical reasoning",
     "Sectional and full-length mock tests",
     "Written ability test and interview practice"
   ],
-  "careers": [
-    "iims-and-mba",
-    "management",
-    "consulting",
-    "finance",
-    "banking",
-    "business-analytics",
-    "entrepreneurship",
-    "corporate-careers"
-  ],
-  "enquiry_phones": [
-    "9666829555",
-    "9666829554"
-  ],
-  "enquiry_emails": [
-    "cpejuniorcollege@gmail.com"
-  ],
-  "duration": "Integrated with 2 years of Intermediate",
-  "eligibility": "Class 10 pass with at least 60% marks. Age eligibility varies each year—check the latest IIM notification.",
-  "board": "Board of Intermediate Education, Andhra Pradesh",
   "sections": [
     {
       "heading": "Eligibility",
       "paragraphs": [
-        "Pass in Class 10 with a minimum of 60% marks. IIM eligibility requirements differ by institute and admission year, including Class 10 and Class 12 marks, category relaxations and age limits. Verify the exact requirements in each IIM’s current admission notification."
+        "### Eligibility\n\nStudents must have passed Class X with a minimum of 60% aggregate marks to enrol in CPE’s Integrated MEC with IPMAT programme.\n\n**IIM Admission Requirements**\n\n- **IPMAT Indore** – Pass in Classes X and XII, with no minimum percentage prescribed. \n- **IPMAT Rohtak** – Minimum 60% in both Classes X and XII (55% for SC/ST/PwD candidates). \n- **JIPMAT (IIM Jammu & Bodh Gaya)** – Minimum 60% in both Classes X and XII (55% for SC/ST/PwD candidates).\n\n*Age limits, qualifying years and category-wise relaxations apply as per the respective IIM admission policies. CPE provides guidance on eligibility and admission procedures.*"
       ],
       "items": [],
       "closing_paragraphs": [],
@@ -48,7 +32,7 @@
     {
       "heading": "What is IPMAT?",
       "paragraphs": [
-        "The Integrated Programme in Management Aptitude Test (IPMAT) is the entrance examination for the five-year Integrated Programme in Management (IPM) offered by IIM Indore and IIM Rohtak. The IPM combines a three-year undergraduate degree with a two-year MBA. At IIM Indore, students who exit after three years receive a BA (Foundations of Management); those who continue receive the MBA. Students in the IPM enter the same MBA classroom as regular PGP students in the final two years."
+        "### What are IPMAT and JIPMAT?\n\nThe Integrated Programme in Management Aptitude Test (IPMAT) and the Joint Integrated Programme in Management Admission Test (JIPMAT) provide students with an opportunity to join the Indian Institutes of Management (IIMs) directly after Class XII, without having to complete a bachelor’s degree or appear for CAT.\n\nThe five-year Integrated Programme in Management (IPM) combines three years of undergraduate education with two years of MBA studies.\n\nIIM Indore and IIM Rohtak conduct separate entrance examinations, while the National Testing Agency (NTA) conducts JIPMAT for IIM Jammu and IIM Bodh Gaya.\n\n**Through IPMAT**\n\n- IIM Indore – BA (Foundations of Management) + MBA\n- IIM Rohtak – BBA + MBA\n\n**Through JIPMAT**\n\n- IIM Jammu – BBA + MBA\n- IIM Bodh Gaya – BBA + MBA\n\nStudents can either exit after successfully completing three years with a bachelor’s degree or continue towards an MBA at the same institution without appearing for CAT, subject to fulfilling the respective institute’s academic requirements."
       ],
       "items": [],
       "closing_paragraphs": [],
@@ -211,5 +195,22 @@
       "closing_paragraphs": [],
       "subsections": []
     }
+  ],
+  "careers": [
+    "iims-and-mba",
+    "management",
+    "consulting",
+    "finance",
+    "banking",
+    "business-analytics",
+    "entrepreneurship",
+    "corporate-careers"
+  ],
+  "enquiry_phones": [
+    "9666829555",
+    "9666829554"
+  ],
+  "enquiry_emails": [
+    "cpejuniorcollege@gmail.com"
   ]
 }
