@@ -1,5 +1,6 @@
 {
   "code": "CLAT",
+  "display_code": "MEC/CEC CLAT",
   "title": "Intermediate MEC / CEC with CLAT Integration",
   "heading": "CLAT Coaching in Visakhapatnam with Integrated MEC/CEC",
   "tagline": "Structured CLAT coaching for students aiming at National Law Universities.",
@@ -8,6 +9,9 @@
     "meta_description": "Prepare for CLAT at CPE in Visakhapatnam through a two-year MEC/CEC programme covering English, current affairs, legal reasoning and logical reasoning. Enquire today."
   },
   "order": 3,
+  "duration": "2 Years (1st & 2nd Year Intermediate)",
+  "eligibility": "Class 10 pass required. CLAT-UG has no upper age limit.",
+  "board": "Board of Intermediate Education, Andhra Pradesh",
   "overview": "This programme is designed for students pursuing Intermediate MEC/CEC who want to build a strong foundation in Commerce, Economics, Mathematics, and Business Studies while preparing simultaneously for the Common Law Admission Test (CLAT). The integrated curriculum combines Intermediate academics with structured CLAT preparation, helping students develop skills in English, Current Affairs, Legal Reasoning, Logical Reasoning, and Quantitative Techniques.",
   "highlights": [
     "Legal reasoning and legal aptitude",
@@ -15,26 +19,6 @@
     "Current affairs and general knowledge",
     "Sectional and full-length mock tests"
   ],
-  "careers": [
-    "national-law-universities",
-    "integrated-law-degrees",
-    "corporate-law",
-    "litigation",
-    "legal-consultancy",
-    "judiciary",
-    "civil-services",
-    "public-policy"
-  ],
-  "enquiry_phones": [
-    "9666829555",
-    "9666829554"
-  ],
-  "enquiry_emails": [
-    "cpejuniorcollege@gmail.com"
-  ],
-  "duration": "2 Years (1st & 2nd Year Intermediate)",
-  "eligibility": "Class 10 pass required. CLAT-UG has no upper age limit.",
-  "board": "Board of Intermediate Education, Andhra Pradesh",
   "sections": [
     {
       "heading": "Eligibility",
@@ -155,5 +139,22 @@
       "closing_paragraphs": [],
       "subsections": []
     }
+  ],
+  "careers": [
+    "national-law-universities",
+    "integrated-law-degrees",
+    "corporate-law",
+    "litigation",
+    "legal-consultancy",
+    "judiciary",
+    "civil-services",
+    "public-policy"
+  ],
+  "enquiry_phones": [
+    "9666829555",
+    "9666829554"
+  ],
+  "enquiry_emails": [
+    "cpejuniorcollege@gmail.com"
   ]
 }
