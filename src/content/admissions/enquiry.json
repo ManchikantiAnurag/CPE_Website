@@ -12,7 +12,7 @@
     "link_href": "/contact",
     "call_prefix": "or call"
   },
-  "success_message": "Thank you. Your enquiry has been submitted — our admissions team will call you shortly.",
+  "success_message": "Thank you. Your enquiry has been submitted.",
   "labels": {
     "student_name": "Student Name",
     "parent_name": "Parent Name",
