@@ -1,5 +1,6 @@
 {
-  "code": "CEC",
+  "code": "MEC/ CEC",
+  "display_code": "MEC / CEC",
   "title": "Intermediate MEC/CEC",
   "heading": "Intermediate MEC and CEC Courses After 10th in Visakhapatnam",
   "tagline": "MEC combines Intermediate studies with CA/CMA Foundation coaching, preparing students for accounting and finance careers.",
@@ -8,6 +9,9 @@
     "meta_description": "Explore CPE's two-year MEC and CEC courses after 10th in Visakhapatnam, with commerce education and integrated CLAT preparation. Enquire about admissions."
   },
   "order": 4,
+  "duration": "2 Years (1st & 2nd Year Intermediate)",
+  "eligibility": "Pass in Class 10 (SSC / CBSE / ICSE or equivalent)",
+  "board": "Board of Intermediate Education, Andhra Pradesh",
   "overview": "This programme is designed for students pursuing Intermediate MEC/CEC who want to develop a strong foundation in commerce, economics, mathematics, and related subjects. The curriculum focuses on conceptual understanding, academic excellence, and essential skills needed for higher education.\nThrough structured classroom learning, regular assessments, and academic guidance, students are prepared for a wide range of future pathways in Commerce, Management, Economics, Finance, Law, and other professional fields.",
   "highlights": [
     "Choice of MEC or CEC stream",
@@ -15,29 +19,6 @@
     "Regular assessments and academic guidance",
     "Career guidance for higher education and professional courses"
   ],
-  "careers": [
-    "ca-and-cma",
-    "accounting-and-finance",
-    "auditing-and-taxation",
-    "corporate-finance",
-    "banking-and-financial-services",
-    "cost-management",
-    "financial-analysis",
-    "corporate-compliance",
-    "government-services",
-    "higher-education",
-    "entrepreneurship"
-  ],
-  "enquiry_phones": [
-    "9666829555",
-    "9666829554"
-  ],
-  "enquiry_emails": [
-    "cpejuniorcollege@gmail.com"
-  ],
-  "duration": "2 Years (1st & 2nd Year Intermediate)",
-  "eligibility": "Pass in Class 10 (SSC / CBSE / ICSE or equivalent)",
-  "board": "Board of Intermediate Education, Andhra Pradesh",
   "sections": [
     {
       "heading": "Eligibility",
@@ -100,5 +81,24 @@
       "subsections": []
     }
   ],
-  "display_code": "MEC / CEC"
+  "careers": [
+    "ca-and-cma",
+    "accounting-and-finance",
+    "auditing-and-taxation",
+    "corporate-finance",
+    "banking-and-financial-services",
+    "cost-management",
+    "financial-analysis",
+    "corporate-compliance",
+    "government-services",
+    "higher-education",
+    "entrepreneurship"
+  ],
+  "enquiry_phones": [
+    "9666829555",
+    "9666829554"
+  ],
+  "enquiry_emails": [
+    "cpejuniorcollege@gmail.com"
+  ]
 }
