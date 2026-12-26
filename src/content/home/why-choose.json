@@ -1,5 +1,5 @@
 {
-  "eyebrow": "Why CPE",
+  "eyebrow": "Why CPE?",
   "title": "Why CPE Is the Best Coaching Institute for CA and CMA",
   "items": [
     {
@@ -10,27 +10,27 @@
     {
       "icon": "lucide:clipboard-check",
       "title": "Weekly Assessment",
-      "description": "IPE Exam Every Monday\nFoundation Tests After Completion of Each Topic\nIPMAT Divisional Exam"
+      "description": "IPE Exam Every Monday\nFoundation Tests After Completion of Each Topic\nIPMAT/CLAT Online & Offline Exams"
     },
     {
       "icon": "lucide:laptop",
       "title": "Pro Batch",
-      "description": "Online Examinations\nOnline Classes\nOnline Assignments"
+      "description": "Pre-Result Oriented Batch\nOnline Examinations\nOnline Assignments"
     },
     {
       "icon": "lucide:clock",
       "title": "Timings",
-      "description": "IPE + CA Foundation: 9:00 AM – 5:40 PM\nIPE: 9:00 AM – 2:30 PM\nIPMAT/CLAT: 2:30 PM – 4:40 PM"
+      "description": "MEC + CA/CMA Foundation: 9:00 AM – 5:40 PM\nMEC/CEC: 9:20 AM – 4:40 PM\nMEC + IPMAT - 9:20 AM - 4:40 PM\nCEC/MEC + CLAT: 9:20 AM – 4:40 PM"
     },
     {
       "icon": "lucide:contact",
       "title": "Experienced Faculty",
-      "description": "Intermediate Education Led by Experienced and Qualified Faculty"
+      "description": "Intermediate Education Led by Experienced and Qualified Faculty\nCA/ CMA Foundation Taught by CA/ CMA Qualified & Experienced Faculty\nIPMAT/ CLAT Coaching by IIM Grads as Faculty"
     },
     {
       "icon": "lucide:calendar-check",
       "title": "Integrated Micro Schedule",
-      "description": "MEC/CEC Integration\nCA Foundation from 1st Year\nIPMAT/CLAT from 1st Year"
+      "description": "MEC/CEC Integration\nCA Foundation from 1st day of 1st Year\nIPMAT/CLAT from 1st day of 1st Year"
     }
   ]
 }
